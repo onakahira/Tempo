@@ -1,0 +1,1691 @@
+{
+  "plans": {
+    "e5ed11ee-79a9-4549-aebd-e205d013c852": {
+      "company": "GitHub",
+      "role": "Frontend Engineer",
+      "summary": {
+        "focus": [
+          "JavaScript Fundamentals",
+          "Frontend Algorithms",
+          "Data Structures",
+          "Web Performance",
+          "React Patterns"
+        ],
+        "timePerDay": 240,
+        "difficultyCurve": "easy → medium → hard"
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "JavaScript Fundamentals & Easy Array Problems",
+          "items": [
+            {
+              "type": "reading",
+              "title": "JavaScript Event Loop and Asynchronous Concepts",
+              "link": "https://javascript.info/event-loop",
+              "difficulty": "easy",
+              "est_time": 30,
+              "rationale": "GitHub's frontend stack heavily relies on async JavaScript. Understanding the event loop is crucial as GitHub interviews often test knowledge of promises, callbacks, and async/await patterns used throughout their codebase.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Two Sum (LeetCode #1)",
+              "link": "https://leetcode.com/problems/two-sum/",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Fundamental hash map pattern frequently appears in GitHub interviews. This problem teaches optimal O(n) solutions using JavaScript objects/Maps, which are essential for frontend state management.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Valid Anagram (LeetCode #242)",
+              "link": "https://leetcode.com/problems/valid-anagram/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "Tests string manipulation and hash table usage - common in GitHub's coding assessments. Frontend engineers frequently work with string parsing for search features and file content analysis.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i2"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Contains Duplicate (LeetCode #217)",
+              "link": "https://leetcode.com/problems/contains-duplicate/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "Reinforces Set data structure knowledge critical for GitHub's UI state deduplication. This pattern appears when managing unique repository tags, branch names, or file lists.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i3"
+            },
+            {
+              "type": "reading",
+              "title": "Closures and Scope in JavaScript",
+              "link": "https://javascript.info/closure",
+              "difficulty": "easy",
+              "est_time": 25,
+              "rationale": "GitHub interviews test deep JavaScript knowledge including closures for event handlers, module patterns, and custom hooks in React. Essential for understanding GitHub's component architecture.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i4"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Best Time to Buy and Sell Stock (LeetCode #121)",
+              "link": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+              "difficulty": "easy",
+              "est_time": 25,
+              "rationale": "Teaches single-pass array optimization techniques. Similar logic applies to GitHub's analytics dashboards where you need to track min/max values efficiently across large datasets.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i5"
+            },
+            {
+              "type": "reading",
+              "title": "Frontend Interview Preparation - Common Patterns",
+              "link": "https://www.greatfrontend.com/",
+              "difficulty": "easy",
+              "est_time": 30,
+              "rationale": "GitHub values engineers who understand frontend-specific patterns. This resource covers practical scenarios like implementing debounce, throttle, and deep clone - functions GitHub engineers use daily.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i6"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Valid Palindrome (LeetCode #125)",
+              "link": "https://leetcode.com/problems/valid-palindrome/",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Two-pointer technique essential for string validation tasks in GitHub's frontend. Applicable to search query validation and text filtering in code editors.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d1-i7"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Hash Maps, Arrays & JavaScript Deep Dive",
+          "items": [
+            {
+              "type": "reading",
+              "title": "JavaScript 'this' keyword and Execution Context",
+              "link": "https://javascript.info/object-methods",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "GitHub frontend interviews frequently test understanding of 'this' binding in event handlers and class methods. Critical for debugging React component issues and understanding GitHub's codebase.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Group Anagrams (LeetCode #49)",
+              "link": "https://leetcode.com/problems/group-anagrams/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Advanced hash map usage for grouping similar items - directly applicable to GitHub's file organization, tag grouping, and search result categorization features.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Top K Frequent Elements (LeetCode #347)",
+              "link": "https://leetcode.com/problems/top-k-frequent-elements/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Frequency counting with hash maps is common in GitHub's analytics features. Used for showing most active contributors, popular repositories, or trending topics.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i2"
+            },
+            {
+              "type": "reading",
+              "title": "Debouncing and Throttling in JavaScript",
+              "link": "https://css-tricks.com/debouncing-throttling-explained-examples/",
+              "difficulty": "medium",
+              "est_time": 25,
+              "rationale": "GitHub interviews specifically test implementation of debounce/throttle functions for search inputs and scroll handlers. Essential for performance optimization in GitHub's search and infinite scroll features.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i3"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Longest Consecutive Sequence (LeetCode #128)",
+              "link": "https://leetcode.com/problems/longest-consecutive-sequence/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "O(n) hash set solution pattern appears in GitHub's commit timeline analysis and issue tracking systems where you need to find consecutive ranges efficiently.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i4"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Product of Array Except Self (LeetCode #238)",
+              "link": "https://leetcode.com/problems/product-of-array-except-self/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Tests array manipulation without division - pattern used in GitHub's statistics calculations and data aggregation features where certain values need to be excluded from computations.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i5"
+            },
+            {
+              "type": "reading",
+              "title": "Web Performance Optimization Techniques",
+              "link": "https://web.dev/learn-web-vitals/",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "GitHub prioritizes performance. Knowledge of Core Web Vitals (LCP, FID, CLS) demonstrates understanding of user experience optimization critical for GitHub's massive scale.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d2-i6"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Trees, Recursion & React Patterns",
+          "items": [
+            {
+              "type": "reading",
+              "title": "React Hooks Deep Dive - useState, useEffect, useMemo",
+              "link": "https://react.dev/learn",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "GitHub's frontend is built with React. Interviews test custom hooks implementation and understanding of React lifecycle. Essential for pair programming rounds at GitHub.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Maximum Depth of Binary Tree (LeetCode #104)",
+              "link": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "Tree traversal fundamentals apply to GitHub's file system navigation, component tree rendering, and hierarchical data structures in their UI components.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Same Tree (LeetCode #100)",
+              "link": "https://leetcode.com/problems/same-tree/",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Tree comparison logic used in GitHub's diff algorithms and comparing virtual DOM trees in React. Fundamental for understanding GitHub's code comparison features.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i2"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Invert Binary Tree (LeetCode #226)",
+              "link": "https://leetcode.com/problems/invert-binary-tree/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "Classic tree recursion problem. GitHub uses similar tree manipulation for organizing repository structures and rendering nested comment threads.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i3"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Validate Binary Search Tree (LeetCode #98)",
+              "link": "https://leetcode.com/problems/validate-binary-search-tree/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "BST validation teaches range-based constraints important for GitHub's sorted data structures like ordered issue lists and chronological commit histories.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i4"
+            },
+            {
+              "type": "reading",
+              "title": "JavaScript Prototypes and Inheritance",
+              "link": "https://javascript.info/prototype-inheritance",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "GitHub interviews test deep JavaScript knowledge including prototypal inheritance. Understanding this helps with implementing polyfills and understanding GitHub's legacy codebase.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i5"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Binary Tree Level Order Traversal (LeetCode #102)",
+              "link": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+              "difficulty": "medium",
+              "est_time": 25,
+              "rationale": "BFS pattern essential for GitHub's breadth-first traversals in dependency graphs, file trees, and rendering nested component hierarchies level by level.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i6"
+            },
+            {
+              "type": "reading",
+              "title": "Implementing Custom React Hooks",
+              "link": "https://react.dev/learn/reusing-logic-with-custom-hooks",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "GitHub expects engineers to create reusable hooks. Common interview question involves implementing hooks like useDebounce, usePrevious, or useLocalStorage for GitHub's feature components.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d3-i7"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Graphs, DFS/BFS & Frontend Problem Solving",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Number of Islands (LeetCode #200)",
+              "link": "https://leetcode.com/problems/number-of-islands/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "DFS/BFS on grids translates to GitHub's connected component analysis in dependency graphs, contributor networks, and identifying isolated code modules.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Clone Graph (LeetCode #133)",
+              "link": "https://leetcode.com/problems/clone-graph/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Deep copying with references is crucial for GitHub's state management. Similar to cloning repository structures or duplicating complex nested objects in React components.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i1"
+            },
+            {
+              "type": "reading",
+              "title": "Accessibility in Web Development (ARIA, Semantic HTML)",
+              "link": "https://web.dev/learn/accessibility/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "GitHub emphasizes inclusive design. Interviews may cover ARIA attributes, keyboard navigation, and screen reader support - critical for GitHub's commitment to accessibility.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i2"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Course Schedule (LeetCode #207)",
+              "link": "https://leetcode.com/problems/course-schedule/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Cycle detection in directed graphs applies to GitHub's CI/CD pipeline dependencies, package dependency resolution, and detecting circular imports in codebases.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i3"
+            },
+            {
+              "type": "reading",
+              "title": "Implement Debounce and Throttle Functions",
+              "link": "https://www.greatfrontend.com/questions/javascript/debounce",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "GitHub coding interviews often ask candidates to implement these utilities from scratch. Used extensively in GitHub's search-as-you-type features and scroll event optimization.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i4"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Longest Substring Without Repeating Characters (LeetCode #3)",
+              "link": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Sliding window technique appears in GitHub's text analysis features, code review highlighting, and efficient string parsing for search functionality.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i5"
+            },
+            {
+              "type": "reading",
+              "title": "Virtual DOM and React Reconciliation",
+              "link": "https://react.dev/learn/preserving-and-resetting-state",
+              "difficulty": "medium",
+              "est_time": 25,
+              "rationale": "Understanding React's reconciliation algorithm is valuable for GitHub interviews. Shows depth of knowledge about how GitHub's UI efficiently updates with minimal DOM manipulation.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d4-i6"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Mock Interviews, Hard Problems & Final Review",
+          "items": [
+            {
+              "type": "reading",
+              "title": "GitHub Frontend Interview Process Overview",
+              "link": "https://prepfully.com/interview-guides/github-software-engineer-interview",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "Understanding GitHub's specific interview format (pair programming, code review component) helps you prepare mentally. GitHub interviews include 50% coding + 50% code review in technical rounds.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Merge Intervals (LeetCode #56)",
+              "link": "https://leetcode.com/problems/merge-intervals/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Interval merging appears in GitHub's calendar features, merge conflict resolution logic, and timeline visualization for commits and pull requests.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Implement Trie (Prefix Tree) (LeetCode #208)",
+              "link": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Tries power GitHub's autocomplete features for file search, user mentions, and code completion. Demonstrates understanding of efficient prefix-based search structures.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i2"
+            },
+            {
+              "type": "ds_algo",
+              "title": "LRU Cache (LeetCode #146)",
+              "link": "https://leetcode.com/problems/lru-cache/",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Caching strategy using hash map + doubly linked list. GitHub uses LRU caching for API responses, repository data, and optimizing frontend performance with memoization.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i3"
+            },
+            {
+              "type": "mock_interview",
+              "title": "Frontend Coding Mock Interview on Pramp",
+              "link": "https://www.pramp.com/",
+              "difficulty": "hard",
+              "est_time": 60,
+              "rationale": "Practice pair programming in a timed environment simulating GitHub's interview format. Get comfortable explaining your thought process and handling code review feedback in real-time.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i4"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Word Search (LeetCode #79)",
+              "link": "https://leetcode.com/problems/word-search/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Backtracking on 2D grids tests DFS mastery. Similar patterns used in GitHub's code search features across file contents and pathfinding in repository structures.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i5"
+            },
+            {
+              "type": "review",
+              "title": "Review All Completed Problems + Notes",
+              "link": "https://neetcode.io/practice",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Consolidate patterns learned over 5 days. Focus on hash maps, trees, graphs, and frontend-specific utilities. GitHub interviews test pattern recognition more than memorization.",
+              "completed": false,
+              "id": "e5ed11ee-79a9-4549-aebd-e205d013c852-d5-i6"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-11-20T18:50:36.399Z",
+      "updatedAt": "2025-11-20T18:58:32.294Z"
+    },
+    "d08941e4-665c-4b70-9f8d-82c1fd40c522": {
+      "company": "Amazon",
+      "role": "Software Engineer I",
+      "summary": {
+        "focus": [
+          "Arrays & Strings",
+          "Trees & Graphs",
+          "Dynamic Programming",
+          "Amazon Leadership Principles",
+          "STAR Method"
+        ],
+        "timePerDay": 180,
+        "difficultyCurve": "easy -> medium -> hard"
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Foundations: Arrays, Strings & Leadership Principles Introduction",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Amazon Leadership Principles Overview",
+              "link": "https://www.amazon.jobs/content/en/our-workplace/leadership-principles",
+              "difficulty": "easy",
+              "est_time": 30,
+              "rationale": "Amazon evaluates ALL candidates on 16 Leadership Principles - this is critical for behavioral rounds and differentiates Amazon from other FAANG companies",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Two Sum (LC #1)",
+              "link": "https://leetcode.com/problems/two-sum/",
+              "difficulty": "easy",
+              "est_time": 25,
+              "rationale": "Most frequently asked Amazon array problem - tests hash table understanding which appears in 60% of Amazon coding rounds",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Merge Sorted Array (LC #88)",
+              "link": "https://leetcode.com/problems/merge-sorted-array/",
+              "difficulty": "easy",
+              "est_time": 25,
+              "rationale": "Common Amazon onsite question - tests two-pointer technique which is essential for Amazon's medium-level problems",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i2"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Palindrome Number (LC #9)",
+              "link": "https://leetcode.com/problems/palindrome-number/",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Frequently appears in Amazon's 60-minute online assessments for SDE I roles - builds string manipulation confidence",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i3"
+            },
+            {
+              "type": "behavioral",
+              "title": "STAR Method Deep Dive & Customer Obsession",
+              "link": "https://www.amazon.jobs/software-development-topics",
+              "difficulty": "easy",
+              "est_time": 40,
+              "rationale": "Amazon explicitly recommends STAR method in interviews - Customer Obsession is the #1 leadership principle evaluated in every round",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i4"
+            },
+            {
+              "type": "behavioral",
+              "title": "Prepare 2 stories: Customer Obsession & Ownership",
+              "link": "https://igotanoffer.com/blogs/tech/amazon-behavioral-interview",
+              "difficulty": "easy",
+              "est_time": 40,
+              "rationale": "SDE I candidates must demonstrate these 2 principles strongly - recent grads should focus on 'bias for action' and 'ownership' per Amazon guidelines",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d1-i5"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Binary Search & Hash Tables + Behavioral Prep",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Missing Element in Sorted Array (LC #1060)",
+              "link": "https://leetcode.com/problems/missing-element-in-sorted-array/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "One of the most frequent Amazon binary search questions from 2025 interview reports - tests ability to optimize O(n) to O(log n)",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d2-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Koko Eating Bananas (LC #875)",
+              "link": "https://leetcode.com/problems/koko-eating-bananas/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Appears regularly in Amazon phone screens - demonstrates binary search on answer space which is a favorite Amazon pattern",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d2-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Meeting Rooms II (LC #253)",
+              "link": "https://leetcode.com/problems/meeting-rooms-ii/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "High-frequency Amazon question testing interval/greedy algorithms - directly relates to Amazon's scheduling and resource allocation systems",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d2-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Write stories for Bias for Action & Deliver Results",
+              "link": "https://www.scarletink.com/p/interviewing-at-amazon-leadership-principles",
+              "difficulty": "medium",
+              "est_time": 45,
+              "rationale": "These principles assess if you can 'move fast' like Amazon demands - critical for SDE I roles where velocity is key performance metric",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d2-i3"
+            },
+            {
+              "type": "reading",
+              "title": "Watch Amazon Coding Interview Tips Video",
+              "link": "https://www.youtube.com/results?search_query=amazon+coding+interview+tips",
+              "difficulty": "easy",
+              "est_time": 35,
+              "rationale": "Amazon's official interview guidance emphasizes problem-solving approach over memorization - understanding their evaluation criteria is crucial",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d2-i4"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Trees & Graph Fundamentals",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Binary Tree Zigzag Level Order Traversal (LC #103)",
+              "link": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "One of the most frequent tree questions at Amazon - tests BFS/DFS which appear in 40% of Amazon technical rounds",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d3-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Lowest Common Ancestor of a Binary Tree (LC #236)",
+              "link": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Amazon asks this in second technical round for SDE I - demonstrates tree recursion mastery which is 'a must' per Amazon interview reports",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d3-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Number of Islands (LC #200)",
+              "link": "https://leetcode.com/problems/number-of-islands/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Canonical graph problem at Amazon testing DFS/BFS on 2D grids - appears in 1 out of 3 Amazon onsite loops according to candidate reports",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d3-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Prepare stories: Learn & Be Curious + Dive Deep",
+              "link": "https://www.tryexponent.com/blog/how-to-nail-amazons-behavioral-interview-questions",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Technical roles heavily emphasize these principles - shows you can analyze root causes and continuously improve like Amazon engineers",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d3-i3"
+            },
+            {
+              "type": "review",
+              "title": "Review Day 1-2 problems and behavioral stories",
+              "link": "https://leetcode.com/problemset/all/?listId=7p5x763",
+              "difficulty": "easy",
+              "est_time": 30,
+              "rationale": "Spaced repetition is critical - Amazon interviews often revisit similar patterns, so reinforcement after 2 days optimizes retention",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d3-i4"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Dynamic Programming & Advanced Trees",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Coin Change (LC #322)",
+              "link": "https://leetcode.com/problems/coin-change/",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Amazon's most asked DP question - interviewers often follow up with variations to test depth of understanding",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d4-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Coin Change II (LC #518)",
+              "link": "https://leetcode.com/problems/coin-change-ii/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Direct follow-up to Coin Change asked in 2025 Amazon interviews - tests ability to adapt DP solutions under pressure",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d4-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Merge Intervals (LC #56)",
+              "link": "https://leetcode.com/problems/merge-intervals/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Top 5 Amazon interview question - critical for AWS resource scheduling scenarios that SDE I roles work on",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d4-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Write stories: Invent & Simplify + Have Backbone, Disagree & Commit",
+              "link": "https://interviewing.io/guides/amazon-leadership-principles",
+              "difficulty": "medium",
+              "est_time": 45,
+              "rationale": "Bar Raiser rounds focus on these principles - shows you can challenge decisions respectfully, critical for Amazon's culture",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d4-i3"
+            },
+            {
+              "type": "reading",
+              "title": "Study Amazon Bar Raiser Process",
+              "link": "https://www.scarletink.com/p/interviewing-at-amazon-leadership-principles",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Understanding Bar Raiser expectations is key - they have veto power and focus heavily on leadership principle depth",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d4-i4"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Hard Problems & Graph Algorithms",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Word Search II (LC #212)",
+              "link": "https://leetcode.com/problems/word-search-ii/",
+              "difficulty": "hard",
+              "est_time": 50,
+              "rationale": "Asked in recent Amazon onsite for SDE I per Glassdoor - tests Trie + DFS combination which demonstrates advanced data structure knowledge",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d5-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Evaluate Division (LC #399)",
+              "link": "https://leetcode.com/problems/evaluate-division/",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Currency converter problem asked in 2025 Amazon SDE I interviews - tests graph modeling and BFS/DFS on weighted graphs",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d5-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Median of Two Sorted Arrays (LC #4)",
+              "link": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+              "difficulty": "hard",
+              "est_time": 45,
+              "rationale": "Frequent Amazon hard problem testing binary search mastery - shows you can handle logarithmic complexity optimization",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d5-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Mock behavioral interview practice with all stories",
+              "link": "https://www.tryexponent.com/questions?company=amazon&role=swe",
+              "difficulty": "hard",
+              "est_time": 45,
+              "rationale": "Simulating interview pressure is essential - Amazon expects concise 2-3 minute STAR responses with deep follow-up readiness",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d5-i3"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Pattern Review & Mock Interview Day",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Random Pick with Weight (LC #528)",
+              "link": "https://leetcode.com/problems/random-pick-with-weight/",
+              "difficulty": "medium",
+              "est_time": 35,
+              "rationale": "Recent Amazon 2025 question combining prefix sum + binary search - tests multiple pattern integration which Amazon favors",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d6-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "K Closest Points to Origin (LC #973)",
+              "link": "https://leetcode.com/problems/k-closest-points-to-origin/",
+              "difficulty": "medium",
+              "est_time": 30,
+              "rationale": "Top 14 most popular Amazon question - demonstrates heap/quickselect knowledge relevant to AWS distance calculations",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d6-i1"
+            },
+            {
+              "type": "mock_interview",
+              "title": "Full 45-min coding mock interview",
+              "link": "https://www.pramp.com/",
+              "difficulty": "hard",
+              "est_time": 60,
+              "rationale": "Amazon SDE I technical rounds are 45-60 minutes with 1 medium problem + follow-ups - mock practice reduces interview anxiety by 40%",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d6-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Practice remaining principles: Earn Trust, Frugality, Think Big",
+              "link": "https://www.levels.fyi/blog/amazon-leadership-principles.html",
+              "difficulty": "medium",
+              "est_time": 40,
+              "rationale": "Round out your leadership principle coverage - interviewers are assigned specific principles, so breadth prevents weak spots",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d6-i3"
+            },
+            {
+              "type": "review",
+              "title": "Review all previous problems - identify weak patterns",
+              "link": "https://leetcode.com/problemset/all/",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "Identifying gaps 1 day before interview allows targeted morning-of review - Amazon expects optimal solutions quickly",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d6-i4"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Final Review & Interview Simulation",
+          "items": [
+            {
+              "type": "review",
+              "title": "Speed-solve 3 medium problems from Days 1-5",
+              "link": "https://leetcode.com/problem-list/7p5x763/",
+              "difficulty": "medium",
+              "est_time": 60,
+              "rationale": "Amazon expects solutions in 30-40 minutes - practicing speed on familiar problems builds confidence and reduces code bugs",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d7-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Record yourself answering top 10 Amazon behavioral questions",
+              "link": "https://igotanoffer.com/blogs/tech/amazon-behavioral-interview",
+              "difficulty": "medium",
+              "est_time": 50,
+              "rationale": "Self-recording reveals filler words and lengthy answers - Amazon values concise, data-backed storytelling per Bar Raiser guidance",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d7-i1"
+            },
+            {
+              "type": "reading",
+              "title": "Review Amazon's 'Why Amazon?' responses",
+              "link": "https://www.tryexponent.com/blog/how-to-nail-amazons-behavioral-interview-questions",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Asked in 80% of Amazon interviews - shows genuine interest and alignment with customer-obsessed mission",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d7-i2"
+            },
+            {
+              "type": "mock_interview",
+              "title": "30-minute behavioral mock with STAR method focus",
+              "link": "https://www.tryexponent.com/practice",
+              "difficulty": "hard",
+              "est_time": 30,
+              "rationale": "Behavioral interviews can make or break Amazon offers - Bar Raisers probe for 15+ minutes on single stories, so depth matters",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d7-i3"
+            },
+            {
+              "type": "reading",
+              "title": "Read Amazon SDE I interview experiences (Glassdoor/Blind)",
+              "link": "https://www.glassdoor.com/Interview/Amazon-Software-Development-Engineer-Interview-Questions-EI_IE6036.0,6_KO7,36.htm",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Recent candidate reports reveal interview patterns and follow-up question types - helps mentally prepare for actual experience",
+              "completed": false,
+              "id": "d08941e4-665c-4b70-9f8d-82c1fd40c522-d7-i4"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-11-20T20:09:24.532Z",
+      "updatedAt": "2025-11-20T20:09:24.532Z"
+    },
+    "259c183b-1da7-4a0d-951e-394011bcd045": {
+      "company": "Google",
+      "role": "Senior Software Engineer",
+      "summary": {
+        "focus": [
+          "Googleyness & Leadership",
+          "System Design at Scale",
+          "Behavioral STAR Stories",
+          "Communication & Trade-offs",
+          "Google Products Knowledge"
+        ],
+        "timePerDay": 30,
+        "difficultyCurve": "foundational -> intermediate -> advanced"
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Googleyness Foundations & Core Behavioral Preparation",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Understanding Google's 4 Core Hiring Attributes",
+              "link": "https://igotanoffer.com/blogs/tech/google-behavioral-interview",
+              "difficulty": "easy",
+              "est_time": 8,
+              "rationale": "Google evaluates candidates on General Cognitive Ability, Leadership, Role-Related Knowledge, and Googleyness. Understanding these attributes is critical as they form the foundation of behavioral assessment at Google.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d1-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Tell me about a time you had to make a decision with limited information",
+              "link": "https://www.careerflow.ai/blog/google-behavioural-interview-guide",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "Google values comfort with ambiguity and bias to action. This question directly tests Googleyness and is frequently asked in G&L interviews for senior roles.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d1-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Describe a time when you disagreed with a teammate and how you resolved it",
+              "link": "https://www.finalroundai.com/blog/google-behavioral-interview-questions",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "Google's collaborative culture emphasizes teamwork and constructive conflict resolution. Senior engineers must demonstrate the ability to navigate interpersonal challenges while maintaining team cohesion.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d1-i2"
+            },
+            {
+              "type": "reading",
+              "title": "Google's SPSIL Framework for Behavioral Answers",
+              "link": "https://igotanoffer.com/blogs/tech/google-interview-questions",
+              "difficulty": "easy",
+              "est_time": 2,
+              "rationale": "Google recommends using Situation-Problem-Solution-Impact-Learning framework rather than traditional STAR. Understanding this structure gives you an advantage in organizing responses.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d1-i3"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "System Design Fundamentals & Leadership Principles",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Google System Design Interview Expectations for Senior Engineers",
+              "link": "https://igotanoffer.com/blogs/tech/google-system-design-interview",
+              "difficulty": "medium",
+              "est_time": 8,
+              "rationale": "As a Senior SWE (L5+), you'll face 1-2 system design rounds focused on high-level design at Google scale. Understanding what interviewers look for is crucial for success.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d2-i0"
+            },
+            {
+              "type": "system_design",
+              "title": "Design Google Drive (File Storage & Sharing Service)",
+              "link": "https://www.designgurus.io/blog/google-system-design-interview-questions-ultimate-guide",
+              "difficulty": "hard",
+              "est_time": 12,
+              "rationale": "This is a classic Google system design question testing distributed storage, versioning, permissions, and scalability - all core to Google's infrastructure expertise. Directly relevant to Google's actual products.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d2-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Tell me about a time you led a team through a difficult situation",
+              "link": "https://interviewkickstart.com/blogs/interview-questions/google-leadership-principles-interview-questions",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "Google evaluates 'emergent leadership' even for IC roles. Senior engineers are expected to demonstrate leadership without authority, making this question critical for L5+ interviews.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d2-i2"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Advanced System Design & Mock Interview Practice",
+          "items": [
+            {
+              "type": "system_design",
+              "title": "Design YouTube (Video Streaming Platform at Scale)",
+              "link": "https://www.geeksforgeeks.org/system-design/google-system-design-interview-questions/",
+              "difficulty": "hard",
+              "est_time": 12,
+              "rationale": "YouTube is a Google product serving billions of users. This question tests your ability to design for massive scale, handle video encoding/storage, CDN strategy, and real-time interactions - all critical for Google interviews.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d3-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Why Google? What makes you a good fit for Google's culture?",
+              "link": "https://interviewkickstart.com/blogs/interview-questions/google-behavioral-interview-questions-to-get-hired-at-google",
+              "difficulty": "medium",
+              "est_time": 8,
+              "rationale": "This is one of the top 5 behavioral questions at Google. Senior candidates must articulate alignment with Google's values: innovation, collaboration, and technical excellence. Shows cultural fit and motivation.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d3-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Tell me about a time you received critical feedback and how you responded",
+              "link": "https://www.senseicopilot.com/blog/google-behavioral-interview-questions",
+              "difficulty": "medium",
+              "est_time": 8,
+              "rationale": "Google values humility and growth mindset. This question tests Googleyness by assessing your openness to feedback and ability to learn from mistakes - essential traits Google identifies in successful engineers.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d3-i2"
+            },
+            {
+              "type": "review",
+              "title": "System Design Trade-offs & Communication Practice",
+              "link": "https://www.systemdesignhandbook.com/guides/google-system-design-interview/",
+              "difficulty": "medium",
+              "est_time": 2,
+              "rationale": "Google emphasizes discussing trade-offs (consistency vs availability, latency vs throughput) and clear communication. Final review ensures you can articulate design decisions effectively during the interview.",
+              "completed": false,
+              "id": "259c183b-1da7-4a0d-951e-394011bcd045-d3-i3"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-11-20T20:35:38.939Z",
+      "updatedAt": "2025-11-30T21:12:49.472Z"
+    },
+    "fc52f8b4-a503-4de1-a23c-955afb5549e2": {
+      "company": "Harvard Medical School",
+      "role": "Medical Student M1",
+      "summary": {
+        "focus": [
+          "Why Medicine & HMS",
+          "Leadership & Teamwork",
+          "Ethics & Healthcare Systems",
+          "Personal Narrative & STAR",
+          "Mock Interviews"
+        ],
+        "timePerDay": 60,
+        "difficultyCurve": "foundational questions -> ethical scenarios -> systems thinking -> mock interviews"
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Understanding HMS Mission & Your Why Medicine Story",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Harvard Medical School Mission and Values Research",
+              "link": "https://meded.hms.harvard.edu/",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "HMS emphasizes preparing physician-scientist-humanist-leaders. Understanding their mission of improving human health through leadership in medicine and science is crucial for articulating fit.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d1-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Why Medicine? - Craft Your Core Narrative",
+              "link": "https://bemoacademicconsulting.com/blog/harvard-medical-school-interview-questions",
+              "difficulty": "easy",
+              "est_time": 25,
+              "rationale": "HMS interviewers consistently ask about motivations for medicine. Your answer must connect personal experiences to systemic understanding of healthcare, demonstrating both empathy and intellectual curiosity.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d1-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Why Harvard? - Align Your Goals with HMS Curriculum",
+              "link": "https://www.joinleland.com/library/a/harvard-medical-school-interview-guide",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "HMS offers Pathways and HST tracks with unique approaches to active learning and early clinical experience. You must articulate specific aspects of HMS that align with your career goals, not generic prestige-based answers.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d1-i2"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Leadership and Personal Growth Stories",
+          "items": [
+            {
+              "type": "reading",
+              "title": "HMS Leadership Expectations - Physician-Leaders",
+              "link": "https://www.blackstonetutors.com/harvard-medicine-interview-questions/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "HMS doctors are automatically in positions of respect and leadership. HMS looks for students who can excel with responsibility, seeking evidence of significant leadership roles like running organizations or medical missions.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d2-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Describe a Leadership Experience (STAR Method)",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS frequently asks candidates to describe situations where they showed leadership and how it benefited their team. This tests your ability to take initiative and influence positive outcomes.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d2-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Tell Me About a Challenge You Overcame",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS wants to see how you deal with adversity and grow from difficult experiences. Your response should demonstrate resilience, self-reflection, and personal development.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d2-i2"
+            },
+            {
+              "type": "review",
+              "title": "Document Your 3-5 Core Stories Using STAR",
+              "link": "https://hr.hms.harvard.edu/sites/default/files/pdf/sample-behavioral-questions.pdf",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "HMS behavioral interviews follow structured competency assessment. Having prepared STAR stories (Situation, Task, Action, Result) ensures you can adapt to various question formats.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d2-i3"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Teamwork, Collaboration, and Communication Skills",
+          "items": [
+            {
+              "type": "behavioral",
+              "title": "Describe a Time You Collaborated with Someone with Conflicting Values",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS student-led interviews assess cultural fit and teamwork. This specific question tests your ability to work with diverse perspectives, essential in HMS's collaborative learning environment.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d3-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "How Will Your Background Contribute to HMS Diversity?",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS values a diverse student body with 17% from underrepresented backgrounds. You must articulate unique perspectives you'll bring to discussions and patient care.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d3-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Effective Communication Skills for Physicians",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS emphasizes communication through its flipped classroom format where daily participation is mandatory. Demonstrating understanding of physician communication is critical.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d3-i2"
+            },
+            {
+              "type": "reading",
+              "title": "HMS Pathways Curriculum - Active Learning Environment",
+              "link": "https://www.roadmaptomed.com/post/hms-interview",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "Understanding that HMS requires daily mandatory class participation in society groups of 40 students helps you frame teamwork answers around collaborative learning.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d3-i3"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Healthcare Systems and Policy Awareness",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Current Healthcare Issues and Massachusetts Context",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS faculty interviews probe awareness of systemic healthcare issues. Understanding Massachusetts' near-universal coverage yet persistent disparities is essential for showing systems-level thinking.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d4-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Describe Problems in Healthcare That Trouble You",
+              "link": "https://www.blackstonetutors.com/harvard-medicine-interview-questions/",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS assesses genuine interest in the current state of health systems. Your answer should connect personal observations to systemic issues like access, equity, or quality.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d4-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "What Role Should Physicians Play in Patient Advocacy?",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS's Center for Primary Care emphasizes social medicine. This question tests whether you understand physicians' responsibilities beyond clinical care to systemic advocacy.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d4-i2"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Ethical Reasoning and Difficult Scenarios",
+          "items": [
+            {
+              "type": "reading",
+              "title": "Medical Ethics Principles Framework",
+              "link": "https://crackingmedadmissions.com/mmi-interview-questions-and-answers-for-medical-school/",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS faculty interviews include ethical reasoning questions. Understanding autonomy, beneficence, non-maleficence, and justice provides structure for analyzing ethical dilemmas.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d5-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Discuss an Ethical Dilemma You Faced",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "hard",
+              "est_time": 20,
+              "rationale": "HMS specifically asks how ethical dilemmas shaped your view of patient autonomy. This tests moral reasoning and ability to navigate complex situations with nuance.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d5-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "Patient Scenario: Difficult Patient Behavior Management",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS may present clinical scenarios testing your approach to challenging patient interactions, assessing empathy, communication, and professionalism.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d5-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "How Would You Address Racism in Medical Training?",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "hard",
+              "est_time": 10,
+              "rationale": "HMS's Community Health Equity Lab focuses on reducing health disparities. This question assesses commitment to equity and ability to propose actionable solutions.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d5-i3"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Research, Innovation, and Scholarly Interests",
+          "items": [
+            {
+              "type": "behavioral",
+              "title": "Tell Me About Your Research Experience",
+              "link": "https://www.studentdoctor.net/schools-database/interview-feedback/summary/HMS/harvard-medical-school",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS commonly asks detailed questions about research. Both Pathways and HST tracks require scholarly projects, so demonstrating research aptitude and intellectual curiosity is crucial.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d6-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "How Do You Plan to Contribute to Medical Knowledge and Innovation?",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS emphasizes innovation through CRISPR, AI diagnostics, and translational research. You must articulate how you'll participate in advancing medicine beyond clinical practice.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d6-i1"
+            },
+            {
+              "type": "reading",
+              "title": "HMS Center for Primary Care and Health Equity Lab",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "Citing specific HMS programs like the Community Health Equity Lab or SHARPS Initiative demonstrates informed fit and genuine interest in HMS's institutional priorities.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d6-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "How Will You Keep Up with Rapidly Evolving Medicine?",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "HMS's commitment to lifelong learning means you must demonstrate strategies for continuous education and adaptability in a changing medical landscape.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d6-i3"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Service, Commitment, and Community Impact",
+          "items": [
+            {
+              "type": "behavioral",
+              "title": "Demonstrate Your Commitment to Serving Others",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS prepares students for lifelong service in medicine. You must provide concrete examples of sustained community engagement and positive impact.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d7-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Experiences That Made You Want to Practice Medicine",
+              "link": "https://www.blackstonetutors.com/harvard-medicine-interview-questions/",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS wants to see true passion for medicine reflected in meaningful clinical exposure, volunteering, or patient interactions that shaped your commitment.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d7-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "If Your Goal is Helping People, Why Not Other Careers?",
+              "link": "https://www.studentdoctor.net/schools-database/interview-feedback/summary/HMS/harvard-medical-school",
+              "difficulty": "hard",
+              "est_time": 15,
+              "rationale": "HMS interviewers ask this challenging question to assess whether you've deeply considered why medicine specifically, testing conviction and self-awareness.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d7-i2"
+            },
+            {
+              "type": "review",
+              "title": "Review Your Application - Know Every Detail",
+              "link": "https://www.joinleland.com/library/a/harvard-medical-school-interview-guide",
+              "difficulty": "easy",
+              "est_time": 5,
+              "rationale": "HMS interviewers thoroughly review applications and ask specific questions about listed activities, research, and experiences. You must recall and explain every detail confidently.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d7-i3"
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "theme": "Personal Qualities and Self-Reflection",
+          "items": [
+            {
+              "type": "behavioral",
+              "title": "What Qualities Make an Effective Medical Student and Physician?",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS assesses whether you understand the qualities needed for success in medicine and can articulate which ones you possess with evidence.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d8-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Tell Me About Your Family and Background",
+              "link": "https://www.studentdoctor.net/schools-database/interview-feedback/summary/HMS/harvard-medical-school",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "HMS interviewers often start with questions about family and childhood to understand your values, support system, and formative experiences.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d8-i1"
+            },
+            {
+              "type": "behavioral",
+              "title": "What About Yourself Do You Take Particular Pride In?",
+              "link": "https://www.studentdoctor.net/schools-database/interview-feedback/summary/HMS/harvard-medical-school",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "This question assesses self-awareness and values. HMS wants students who can identify their strengths while remaining humble and growth-oriented.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d8-i2"
+            },
+            {
+              "type": "behavioral",
+              "title": "Prioritizing Competing Commitments or Tasks",
+              "link": "https://thebrightdoctor.com/school/harvard",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "HMS's demanding curriculum with mandatory daily classes requires excellent time management. Demonstrating prioritization skills and stress management is essential.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d8-i3"
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "theme": "Mock Interview Practice and Refinement",
+          "items": [
+            {
+              "type": "mock_interview",
+              "title": "Full-Length Faculty Interview Simulation (60-90 min condensed)",
+              "link": "https://www.joinleland.com/library/a/harvard-medical-school-interview-guide",
+              "difficulty": "hard",
+              "est_time": 40,
+              "rationale": "HMS faculty interviews are conversational and probe deeply into your journey, ethics, and systems awareness. Practicing full-length simulations builds stamina and confidence for 60-90 minute interviews.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d9-i0"
+            },
+            {
+              "type": "review",
+              "title": "Self-Evaluate Mock Interview Performance",
+              "link": "https://www.confetto.ai/articles/preparing-for-the-harvard-medical-school-interview",
+              "difficulty": "medium",
+              "est_time": 20,
+              "rationale": "HMS values narrative coherence - weaving personal anecdotes into systemic critiques. Review your answers for clarity, specificity, and connection to HMS's mission.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d9-i1"
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "theme": "Final Preparation and Interview Day Readiness",
+          "items": [
+            {
+              "type": "reading",
+              "title": "HMS Virtual Interview Best Practices",
+              "link": "https://meded.hms.harvard.edu/interview-day",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "For 2025-2026, all HMS interviews are virtual. Ensuring professional setup with good lighting, audio, and practicing eye contact with camera is crucial.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d10-i0"
+            },
+            {
+              "type": "behavioral",
+              "title": "Prepare 3-5 Thoughtful Questions for Your Interviewer",
+              "link": "https://www.joinleland.com/library/a/harvard-medical-school-interview-guide",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "HMS interviews are conversational, and interviewers often want you to ask questions. Prepare questions about scholarly projects, combining research with clinical practice, or society experiences.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d10-i1"
+            },
+            {
+              "type": "review",
+              "title": "Review Your Core Stories and HMS-Specific Talking Points",
+              "link": "https://bemoacademicconsulting.com/blog/harvard-medical-school-interview-questions",
+              "difficulty": "easy",
+              "est_time": 20,
+              "rationale": "Final review ensures you can confidently articulate your Why Medicine, Why HMS, leadership examples, and ethical reasoning without sounding rehearsed.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d10-i2"
+            },
+            {
+              "type": "reading",
+              "title": "Day-Of Confidence Building and Mindset Preparation",
+              "link": "https://www.joinleland.com/library/a/harvard-medical-school-interview-guide",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "HMS emphasizes authenticity - being yourself and showcasing genuine personality. Final mental preparation focuses on staying calm, confident, and authentic during interviews.",
+              "completed": false,
+              "id": "fc52f8b4-a503-4de1-a23c-955afb5549e2-d10-i3"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-11-20T21:03:06.617Z",
+      "updatedAt": "2025-11-30T18:41:00.781Z"
+    },
+    "e105206d-94a9-45f6-8426-61fc638c86cc": {
+      "company": "Samsara",
+      "role": "Backend Engineer",
+      "summary": {
+        "focus": [
+          "String Parsing",
+          "IoT System Design",
+          "Data Structures",
+          "Fleet Management Systems",
+          "Scalability"
+        ],
+        "timePerDay": 30,
+        "difficultyCurve": "easy -> medium -> hard"
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "String Manipulation & Parsing Fundamentals",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Implement strStr()",
+              "link": "https://leetcode.com/problems/implement-strstr/",
+              "difficulty": "easy",
+              "est_time": 15,
+              "rationale": "Samsara frequently asks string parsing questions like markdown processors and substring detection during phone screens",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d1-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Valid Parentheses",
+              "link": "https://leetcode.com/problems/valid-parentheses/",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "Tests parsing skills essential for HTML tag insertion questions commonly asked at Samsara",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d1-i1"
+            },
+            {
+              "type": "reading",
+              "title": "Samsara IoT Platform Overview",
+              "link": "https://www.samsara.com/",
+              "difficulty": "easy",
+              "est_time": 5,
+              "rationale": "Understanding Samsara's Connected Operations Cloud and fleet management products is crucial for demonstrating company knowledge",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d1-i2"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Array & Hash Map Problems",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Two Sum",
+              "link": "https://leetcode.com/problems/two-sum/",
+              "difficulty": "easy",
+              "est_time": 10,
+              "rationale": "Classic foundational problem for hash map usage, Samsara emphasizes practical coding over algorithm-heavy questions",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d2-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Group Anagrams",
+              "link": "https://leetcode.com/problems/group-anagrams/",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "Tests data structuring abilities relevant to parsing and organizing sensor data in IoT systems",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d2-i1"
+            },
+            {
+              "type": "reading",
+              "title": "String Parsing Interview Pattern",
+              "link": "https://leetcode.com/discuss/interview-question/1034881/Samsara-telephonic-interview-problem",
+              "difficulty": "medium",
+              "est_time": 5,
+              "rationale": "Real Samsara interview question about building markdown processors with HTML tag insertion",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d2-i2"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Command Line & Configuration Parsing",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "Design HashSet",
+              "link": "https://leetcode.com/problems/design-hashset/",
+              "difficulty": "easy",
+              "est_time": 12,
+              "rationale": "Design questions appear in Samsara interviews, tests ability to structure data for command-line argument parsing",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d3-i0"
+            },
+            {
+              "type": "reading",
+              "title": "Samsara Interview Experience - Command Line Parser",
+              "link": "https://leetcode.com/discuss/interview-experience/5516394/Samsara-Interview/",
+              "difficulty": "medium",
+              "est_time": 8,
+              "rationale": "Actual candidate describes coding interview where they built a service to parse command line arguments",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d3-i1"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Text Justification",
+              "link": "https://leetcode.com/problems/text-justification/",
+              "difficulty": "hard",
+              "est_time": 10,
+              "rationale": "String formatting problem similar to Samsara's text justification question mentioned in recent interviews",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d3-i2"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "System Design - IoT Data Ingestion",
+          "items": [
+            {
+              "type": "system_design",
+              "title": "Design Real-Time Fleet Tracking System",
+              "link": "https://www.youtube.com/watch?v=bUHFg8CZFws",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "Directly relevant to Samsara's core product - Connected Operations Cloud for vehicle telematics and fleet management",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d4-i0"
+            },
+            {
+              "type": "reading",
+              "title": "IoT System Architecture Basics",
+              "link": "https://www.interviewquery.com/interview-guides/samsara-software-engineer",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "Samsara uses IoT sensors and cloud platforms extensively - understanding data flow from edge to cloud is critical",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d4-i1"
+            },
+            {
+              "type": "reading",
+              "title": "Designing Data-Intensive Applications - Chapter 1",
+              "link": "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/",
+              "difficulty": "medium",
+              "est_time": 5,
+              "rationale": "Foundation for understanding reliable, scalable backend systems that Samsara builds for physical operations",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d4-i2"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "System Design - Fraud Detection & Analytics",
+          "items": [
+            {
+              "type": "system_design",
+              "title": "Design Fraud Detection System for Fleet Payments",
+              "link": "https://www.youtube.com/watch?v=gWu7yFHHRhI",
+              "difficulty": "hard",
+              "est_time": 18,
+              "rationale": "Actual Samsara system design question: design service to track fleet fuel card payments and detect fraudulent transactions",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d5-i0"
+            },
+            {
+              "type": "reading",
+              "title": "Stream Processing & Real-Time Analytics",
+              "link": "https://aws.amazon.com/streaming-data/",
+              "difficulty": "medium",
+              "est_time": 7,
+              "rationale": "Samsara processes 120+ billion API calls and 80 billion miles of data - understanding streaming architecture is essential",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d5-i1"
+            },
+            {
+              "type": "reading",
+              "title": "Microservices Architecture",
+              "link": "https://microservices.io/patterns/microservices.html",
+              "difficulty": "medium",
+              "est_time": 5,
+              "rationale": "Samsara uses microservices for their scalable IoT platform with multiple product lines",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d5-i2"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Data Structures & API Design",
+          "items": [
+            {
+              "type": "ds_algo",
+              "title": "LRU Cache",
+              "link": "https://leetcode.com/problems/lru-cache/",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "Common backend design problem, relevant for caching sensor data and API responses at scale",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d6-i0"
+            },
+            {
+              "type": "ds_algo",
+              "title": "Design Time-Based Key-Value Store",
+              "link": "https://leetcode.com/problems/time-based-key-value-store/",
+              "difficulty": "medium",
+              "est_time": 12,
+              "rationale": "Time-series data storage is crucial for Samsara's vehicle telematics and sensor tracking products",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d6-i1"
+            },
+            {
+              "type": "reading",
+              "title": "RESTful API Design Best Practices",
+              "link": "https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/",
+              "difficulty": "easy",
+              "est_time": 3,
+              "rationale": "Samsara backend engineers build APIs for device integration and customer applications",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d6-i2"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Mock Interview & Review",
+          "items": [
+            {
+              "type": "mock_interview",
+              "title": "Samsara-Style Coding Mock",
+              "link": "https://www.pramp.com/",
+              "difficulty": "medium",
+              "est_time": 15,
+              "rationale": "Practice explaining your thought process clearly - Samsara values communication and collaboration during interviews",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d7-i0"
+            },
+            {
+              "type": "system_design",
+              "title": "Design CSV Upload System for Fleet Data",
+              "link": "https://www.youtube.com/watch?v=zKPNUMkwOJE",
+              "difficulty": "medium",
+              "est_time": 10,
+              "rationale": "Practice actual Samsara question: design service where users upload CSV files of vehicle data for analytics",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d7-i1"
+            },
+            {
+              "type": "review",
+              "title": "Review String Parsing Problems",
+              "link": "https://leetcode.com/tag/string/",
+              "difficulty": "medium",
+              "est_time": 5,
+              "rationale": "Final review of Samsara's most common coding pattern - practical string manipulation and parsing problems",
+              "completed": false,
+              "id": "e105206d-94a9-45f6-8426-61fc638c86cc-d7-i2"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-12-01T01:42:06.082Z",
+      "updatedAt": "2025-12-01T01:42:06.082Z"
+    }
+  }
+}
