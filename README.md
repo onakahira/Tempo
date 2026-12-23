@@ -37,8 +37,8 @@ Tempo is a web application that generates personalized, day-by-day study plans f
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd final-project-costco-guys
+git clone https://github.com/KenjiTheHun/Tempo.git
+cd Tempo
 ```
 
 2. Navigate to the app directory:
